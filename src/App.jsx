@@ -606,7 +606,7 @@ export default function App() {
         )}
 
         <footer className="mt-auto py-lg text-center text-xs text-on-surface-variant border-t border-slate-200/30 dark:border-zinc-800/10 relative z-10 select-none">
-          StreakUp Dashboard &copy; 2026. Premium Minimalist & Glassmorphism Edition.
+          &copy; 2026 StreakUp Dashboard &mdash; Developed by <span style={{fontWeight: 600}}>Nguyen Van Tai</span>. All rights reserved.
         </footer>
       </main>
 
